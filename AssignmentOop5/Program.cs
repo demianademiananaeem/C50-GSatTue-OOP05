@@ -15,6 +15,18 @@
              * 
              */
             #endregion
+
+            #region Part01 Q2
+            /*a) Ashallow copy create a new object and copies the value of all fields.
+             * Refernce-type fields are copied as refernces,not as separate objects.
+             * B) A deep copy creates a new object and also creates independent copies of all refernced objects. 
+             * c) Refernce-type members are copied as refernces,so both object share the same refernced object.
+             * d) Refernce-type members are copied into new independent object,
+             * so changes in one object do not affect the other.
+             * e) Deep copy is safer when copying objects that contain mutable refernce-type members,
+             * such as a list of students, because changes to one copy not affect the other.
+             */
+            #endregion
         }
     }
 }
