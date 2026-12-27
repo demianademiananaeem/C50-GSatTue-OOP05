@@ -1,4 +1,6 @@
-﻿namespace AssignmentOop5
+﻿using AssignmentOop3;
+
+namespace AssignmentOop5
 {
     internal class Program
     {
@@ -62,6 +64,28 @@
              * (for traditional optional partial methods).
              */
             #endregion
+
+            #region Part02 Q1 Q2
+            StandardShipment shipment1= new StandardShipment("s101","laptop",2m,50m,"cairo","main street",10);
+            //////Copy 
+            Shipment shipment2=shipment1.CopyShipment();
+            shipment2.Description = "Mobile";
+            Console.WriteLine(shipment1.Description);
+            Console.WriteLine(shipment2.Description);
+            ////Shallow copy   
+            Shipment shipment3 = shipment1.ShallowCopy();
+            shipment3.Description = "Tablat";
+            shipment3.Destination.City = "Alex";
+            Console.WriteLine(shipment1.Destination.City);
+            Console.WriteLine(shipment3.Destination.City);
+            //// Deep copy
+            Shipment shipment4 = shipment1.DeepCopy();
+            shipment4.Destination.City = "Al Minya";
+            Console.WriteLine(shipment1.Destination.City);
+            Console.WriteLine(shipment4.Destination.City);
+
+            #endregion
+
         }
     }
 }
