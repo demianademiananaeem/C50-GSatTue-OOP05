@@ -41,6 +41,15 @@
              * 
              */
             #endregion
+
+            #region Part01 Q4
+            /*a) an extension is a method that allows adding new functionality to 
+             * an existing class without modifying its original source code.
+             * b) the (this) keyword must be used in the first paramerter.
+             * c) An extension method must be declared inside a static class.
+             * b) No, an extension method access private members of the class it extends.
+             */
+            #endregion
         }
     }
 }
