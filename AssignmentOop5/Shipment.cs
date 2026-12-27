@@ -11,6 +11,8 @@ namespace AssignmentOop3
         private decimal weight;
         private decimal deliveryFee;
         private DeliveryAddress destination;
+       
+        public static int TotalShipmentsCreated;
         public string TrackingCode
         {
             get { return trackingCode; }
@@ -36,7 +38,11 @@ namespace AssignmentOop3
         }
         public DeliveryAddress Destination { get; set; }
         public abstract decimal EstimatedCost { get; }
-
+        static Shipment()
+        {
+            TotalShipmentsCreated=0;
+            Console.WriteLine("Shipment System Initialized");
+        }
         public Shipment(string trackingCode)
         {
             this.trackingCode = !string.IsNullOrWhiteSpace(trackingCode) ? trackingCode : "1A";
@@ -44,8 +50,9 @@ namespace AssignmentOop3
             Weight = 1;
             DeliveryFee = 50;
             Destination = new DeliveryAddress("Cairo", "Unknown", 0);
+            TotalShipmentsCreated++;
         }
-
+      
         public Shipment(string trackingCode, string description, decimal weight, decimal deliveryFee, string city, string street, int buildingNumber)
         {
             this.trackingCode = !string.IsNullOrWhiteSpace(trackingCode) ? trackingCode : "1A";
@@ -53,6 +60,7 @@ namespace AssignmentOop3
             Weight = weight;
             DeliveryFee = deliveryFee;
             Destination = new DeliveryAddress(city, street, buildingNumber);
+            TotalShipmentsCreated++;
         }
         public bool UpdateDeliveryFee(decimal newFee)
         {
@@ -80,6 +88,10 @@ namespace AssignmentOop3
                 return true;
             }
             return false;
+        }
+        public static int GetTotalShipmentsCreated()
+        {
+            return TotalShipmentsCreated;
         }
         public abstract void PrintShipment();
 

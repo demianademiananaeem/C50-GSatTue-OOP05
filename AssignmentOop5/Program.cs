@@ -65,25 +65,33 @@ namespace AssignmentOop5
              */
             #endregion
 
-            #region Part02 Q1 Q2
-            StandardShipment shipment1= new StandardShipment("s101","laptop",2m,50m,"cairo","main street",10);
-            //////Copy 
-            Shipment shipment2=shipment1.CopyShipment();
-            shipment2.Description = "Mobile";
-            Console.WriteLine(shipment1.Description);
-            Console.WriteLine(shipment2.Description);
-            ////Shallow copy   
-            Shipment shipment3 = shipment1.ShallowCopy();
-            shipment3.Description = "Tablat";
-            shipment3.Destination.City = "Alex";
-            Console.WriteLine(shipment1.Destination.City);
-            Console.WriteLine(shipment3.Destination.City);
-            //// Deep copy
-            Shipment shipment4 = shipment1.DeepCopy();
-            shipment4.Destination.City = "Al Minya";
-            Console.WriteLine(shipment1.Destination.City);
-            Console.WriteLine(shipment4.Destination.City);
+            #region Part02 Q1 Q2 Q3
+            //StandardShipment shipment1= new StandardShipment("s101","laptop",2m,50m,"cairo","main street",10);
+            ////////Copy 
+            //Shipment shipment2=shipment1.CopyShipment();
+            //shipment2.Description = "Mobile";
+            //Console.WriteLine(shipment1.Description);
+            //Console.WriteLine(shipment2.Description);
+            //////Shallow copy   
+            //Shipment shipment3 = shipment1.ShallowCopy();
+            //shipment3.Description = "Tablat";
+            //shipment3.Destination.City = "Alex";
+            //Console.WriteLine(shipment1.Destination.City);
+            //Console.WriteLine(shipment3.Destination.City);
+            ////// Deep copy
+            //Shipment shipment4 = shipment1.DeepCopy();
+            //shipment4.Destination.City = "Al Minya";
+            //Console.WriteLine(shipment1.Destination.City);
+            //Console.WriteLine(shipment4.Destination.City);
 
+            #endregion
+
+            #region Part02 Q4 Q5 Q6
+            Console.WriteLine(StandardShipment.GetTotalShipmentsCreated());
+            StandardShipment shipment1= new StandardShipment("s101","laptop",2m,50m,"Cairo","main street",10);
+            StandardShipment shipment2= new StandardShipment("s102","Mobile",3m,20m,"Alex","main street",5);
+            StandardShipment shipment3 = new StandardShipment("s103", "Talbet", 2m, 30m, "Al-minya", "main street", 8);
+            Console.WriteLine( StandardShipment.GetTotalShipmentsCreated());
             #endregion
 
         }
