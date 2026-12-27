@@ -100,15 +100,21 @@ namespace AssignmentOop5
             #endregion
 
             #region Part02 Q8
+            //StandardShipment shipment1= new StandardShipment("s101","laptop",2m,50m,"cairo","main street",10);
+            //InternationalShipment shipment2= new InternationalShipment("s101","laptop",2m,50m,"cairo","main street",10,"Egypt", 20m);
+            //ExpressShipment shipment3= new ExpressShipment("s101","laptop",2m,50m,"cairo","main street",10,4m);
+            //Console.WriteLine(shipment1.GetSummary());
+            //Console.WriteLine(shipment2.GetSummary());
+            //Console.WriteLine(shipment3.GetSummary());
+            //Console.WriteLine(shipment1.IsDelivered());
+            //Console.WriteLine(shipment2.IsDelivered());
+            //Console.WriteLine(shipment3.IsDelivered());
+            #endregion
+
+            #region Part02 Q9 Q10
             StandardShipment shipment1= new StandardShipment("s101","laptop",2m,50m,"cairo","main street",10);
-            InternationalShipment shipment2= new InternationalShipment("s101","laptop",2m,50m,"cairo","main street",10,"Egypt", 20m);
-            ExpressShipment shipment3= new ExpressShipment("s101","laptop",2m,50m,"cairo","main street",10,4m);
-            Console.WriteLine(shipment1.GetSummary());
-            Console.WriteLine(shipment2.GetSummary());
-            Console.WriteLine(shipment3.GetSummary());
-            Console.WriteLine(shipment1.IsDelivered());
-            Console.WriteLine(shipment2.IsDelivered());
-            Console.WriteLine(shipment3.IsDelivered());
+            shipment1.UpdateTrackingStatus("out of Delivery");
+            Console.WriteLine(shipment1.GetTrackingStatus());
             #endregion
 
 

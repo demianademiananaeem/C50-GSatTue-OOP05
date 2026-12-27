@@ -4,7 +4,7 @@ using System.Text;
 
 namespace AssignmentOop5
 {
-    internal abstract class Shipment
+    internal abstract partial class Shipment
     {
         private string trackingCode;
         private string description;
