@@ -27,6 +27,20 @@
              * such as a list of students, because changes to one copy not affect the other.
              */
             #endregion
+
+            #region Part01 Q3
+            /*a) A static field belongs to the class itself and is share by all objects .
+             * An instance field belongs to each individual object, and every object has its own copy.
+             * B) A static method belongs to the class, not to a specific object.
+             * No, a static method cannot directly access intance members because it does not belong
+             * to a specific object.
+             * c) A static constructor initializes static members. It is executed automatically once,
+             * before the class is used for the first time.
+             * d) A static class is a class that contains only static members. 
+             * No, you cannot create an object from a static class.
+             * 
+             */
+            #endregion
         }
     }
 }
