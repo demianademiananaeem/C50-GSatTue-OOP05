@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace AssignmentOop3
+namespace AssignmentOop5
 {
     internal class DeliveryAddress
     {

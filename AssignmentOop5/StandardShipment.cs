@@ -1,11 +1,13 @@
-﻿using AssignmentOop5;
+﻿
+using AssignmentOop5;
 using System;
 using System.Collections.Generic;
+using System.Collections.Immutable;
 using System.Text;
 
 namespace AssignmentOop3
 {
-    internal class StandardShipment : Shipment
+    internal class StandardShipment : Shipment ,ITrackable ,IInsurable
     {
         public StandardShipment(string trackingCode) : base(trackingCode)
         {
