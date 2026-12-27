@@ -87,12 +87,18 @@ namespace AssignmentOop5
             #endregion
 
             #region Part02 Q4 Q5 Q6
-            Console.WriteLine(StandardShipment.GetTotalShipmentsCreated());
-            StandardShipment shipment1= new StandardShipment("s101","laptop",2m,50m,"Cairo","main street",10);
-            StandardShipment shipment2= new StandardShipment("s102","Mobile",3m,20m,"Alex","main street",5);
-            StandardShipment shipment3 = new StandardShipment("s103", "Talbet", 2m, 30m, "Al-minya", "main street", 8);
-            Console.WriteLine( StandardShipment.GetTotalShipmentsCreated());
+            //Console.WriteLine(StandardShipment.GetTotalShipmentsCreated());
+            //StandardShipment shipment1= new StandardShipment("s101","laptop",2m,50m,"Cairo","main street",10);
+            //StandardShipment shipment2= new StandardShipment("s102","Mobile",3m,20m,"Alex","main street",5);
+            //StandardShipment shipment3 = new StandardShipment("s103", "Talbet", 2m, 30m, "Al-minya", "main street", 8);
+            //Console.WriteLine( StandardShipment.GetTotalShipmentsCreated());
             #endregion
+
+            #region Part02 Q7
+            DeliveryUtilities.PrintSeparator();
+            DeliveryUtilities.PrintSystemTitle();
+            #endregion
+
 
         }
     }
