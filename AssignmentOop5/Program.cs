@@ -50,6 +50,18 @@
              * b) No, an extension method access private members of the class it extends.
              */
             #endregion
+
+            #region Part01 Q5
+            /* a) A partial class is a class that is divided into multiple parts ascross different files.
+             * All parts are combined into one class during compilation.
+             * b) to organize the code, improve readability, 
+             * and allow multiple developers to work on the same class.
+             * c) A partial method is a method declared in one part of a partial class and implemented
+             * in anther part of the same class. 
+             * d) If a partial method has no implementation, its declaration and calls are removed by the compiler
+             * (for traditional optional partial methods).
+             */
+            #endregion
         }
     }
 }
